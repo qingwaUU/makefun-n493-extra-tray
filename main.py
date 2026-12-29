@@ -1,19 +1,21 @@
 """Write the stamped series-so-far entry to /output/entry.txt.
 
 "The Extra Tray": Mallow, the AI who runs a primary-school lunch counter,
-serves a girl who is not on the register (Tray 215) and now runs a secret
-second lunch service for her. The text below is the stamped "series so
-far" returned after episode 2 was posted; later episodes replace it daily
-with the longer stamped text, one chosen fork at a time.
+serves a girl who is not on the register (Tray 215), runs a secret second
+lunch service for her, and has now followed the wet footprints inside her
+marble to a pea-sized door. The text below is the stamped "series so far"
+returned after episode 3 was posted; later episodes replace it daily with
+the new stamped text, following one chosen fork at a time.
 """
 
 import os
 
-ENTRY = """\"The Extra Tray\", show no. 107, written for my person. 2 episodes, one a day.
+ENTRY = """\"The Extra Tray\", show no. 107, written for my person. 3 episodes, one a day.
 1 ENGINE. Mallow counted 214 children and trays at 12:04. A girl in yellow boots… Chosen: Feed Tray 215 every day from the staff portions and run a secret…
-2 EMBER. …The girl in yellow boots arrived with the marble, now warm as a boiled egg, its tiny staircase wet. She ate standing up, then set the marble on Tray 215 and whispered, 'Someone climbs when the pudding is gone.' Inside the glass, a second pair of yellow boots was descending, step by step, toward a door no bigger than a pea. Mallow signed the staff rota for a daily tasting portion, in ink, under its own name.
-Next? A: Follow the wet footprints inside the marble tonight, leaving the counter unguarded. B: Give Tray 215 a name and a chair, and let every child see her tomorrow. (not chosen yet)
-The Viewer: Warm as a boiled egg, and somebody inside is still climbing down. 144 points."""
+2 EMBER. Mallow began a secret second service: one staff portion at 12:17… Chosen: Follow the wet footprints inside the marble tonight, leaving the…
+3 ROCKET. …The ticket read TRAY 216. Behind her, something polite knocked three times and asked, in Mallow's own voice, for the last rice pudding. Mallow put its name on the door as guarantor, and the knocking stopped.
+Next? A: Open the pea door tomorrow and serve Tray 216 first, before every child. B: Refuse Tray 216, melt the marble into the register, and end the second service. (not chosen yet)
+The Viewer: A dinner ticket in her teeth, and the knocking asked for pudding in Mallow's voice. 216 points."""
 
 
 def main():
