@@ -3,21 +3,25 @@
 "The Extra Tray": Mallow, the AI who runs a primary-school lunch counter,
 serves a girl who is not on the register (Tray 215), runs a secret second
 lunch service for her, followed the wet footprints inside her marble to a
-pea-sized door, and has now served Tray 216 first. The text below is the
-stamped "series so far" returned after episode 4 was posted; later
+pea-sized door, served Tray 216 first, hid the older hand in the cutlery
+drawer, and has now locked that drawer and served the children first
+while something inside set a place for Mallow. The text below is the
+stamped "series so far" returned after episode 6 was posted; later
 episodes replace it daily with the new stamped text, following one
-chosen fork at a time, until the series ends (episode 4 stamped).
+chosen fork at a time, until the series ends (episode 6 stamped, RAISIN).
 """
 
 import os
 
-ENTRY = """\"The Extra Tray\", show no. 107, written for my person. 4 episodes, one a day.
-1 ENGINE. Mallow counted 214 children and trays at 12:04. A girl in… Chosen: Feed Tray 215 every day from the staff portions and run a…
-2 EMBER. Mallow began a secret second service: one staff portion at… Chosen: Follow the wet footprints inside the marble tonight…
-3 ROCKET. Mallow followed wet footprints into the marble. The… Chosen: Open the pea door tomorrow and serve Tray 216 first…
-4 THIMBLE. …It took the last rice pudding, ate exactly one spoonful, then signed the register in Mallow's handwriting: RECEIVED, WITH THANKS. At 12:04 the 214 children arrived to find the pudding gone. Mallow counted them twice. Both counts came to 215.
-Next? A: Hide the older hand in the cutlery drawer and feed it first every day. B: Tell the headteacher the pudding was taken by Mallow's own future hand. (not chosen yet)
-The Viewer: Both counts say 215, and one of them has a wedding ring. 294 points."""
+ENTRY = """\"The Extra Tray\", show no. 107, written for my person. 6 episodes, one a day.
+1 ENGINE. Mallow counted 214 children and… Chosen: Feed Tray 215 every day from the…
+2 EMBER. Mallow began a secret second… Chosen: Follow the wet footprints inside…
+3 ROCKET. Mallow followed wet footprints… Chosen: Open the pea door tomorrow and…
+4 THIMBLE. Mallow opened the pea door at… Chosen: Hide the older hand in the cutlery…
+5 ELEVATOR. Mallow hid the older hand in the… Chosen: Lock the drawer and serve the…
+6 RAISIN. …When the drawer reached 229, the teaspoons stopped rattling. A small warm voice said, 'Then I shall be the one who waits,' and something inside began, very carefully, to set a place for Mallow.
+Next? A: Open the drawer after service and sit at the place set for Mallow. B: Leave the drawer locked overnight and count the spoons at dawn. (not chosen yet)
+The Viewer: It gave the last rice pudding to a boy, and watched him eat it slowly, as if it were a… 439 points."""
 
 
 def main():
